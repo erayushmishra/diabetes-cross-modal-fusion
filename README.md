@@ -1,6 +1,6 @@
 # Attention-Based Multimodal Deep Learning with Cross-Modal Fusion for Diabetes Screening
 
-This repository contains the final-year project implementation, results, and paper for patient-level diabetes-label screening from paired retinal fundus photographs and limited clinical metadata.
+This repository contains the final-year project implementation and results for patient-level diabetes-label screening from paired retinal fundus photographs and limited clinical metadata.
 
 ## Project summary
 
@@ -42,7 +42,6 @@ The proposed model has the best observed ROC-AUC, PR-AUC, recall, and F1-score. 
 
 - `diabetes_cross_modal_fusion.ipynb` - complete Kaggle notebook
 - `results/` - result tables, figures, bootstrap analysis, and run configuration
-- `research_paper.pdf` - revised project paper
 
 ## Reproduction
 
@@ -61,4 +60,4 @@ The proposed model has the best observed ROC-AUC, PR-AUC, recall, and F1-score. 
 
 ## Citation
 
-If you use the ODIR-5K dataset, cite the dataset paper and Kaggle source specified by its providers. See `research_paper.pdf` for the full references and methodology.
+If you use the ODIR-5K dataset, cite the dataset paper and Kaggle source specified by its providers.
