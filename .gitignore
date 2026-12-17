@@ -1,0 +1,15 @@
+# Data and generated feature caches
+data/
+datasets/
+*.npz
+*.h5
+*.keras
+*.ckpt
+
+# Notebook checkpoints and local environments
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+
+# Large archive outputs
+*.zip
