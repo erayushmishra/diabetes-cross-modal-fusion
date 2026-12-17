@@ -1,0 +1,5 @@
+Stage,Count
+Patients in ODIR-5K,3500
+With both eye images available,3034
+Diabetes positive (D=1),1018
+Diabetes negative (D=0),2016
